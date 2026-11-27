@@ -82,13 +82,5 @@ Smart-Exam-Hall-Attendance-System/
 - 📱 Mobile app for admin monitoring  
 - 🧑‍💼 Admin registration with role-based access
 
-
----
-
-## 🙌 Acknowledgements
-
-Special thanks to our guide Dr. Arijit Dey and teammates who supported us throughout this project.  
-Built with passion and dedication as part of our MCA Major Project.
-
 ---
 
